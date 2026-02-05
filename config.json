@@ -1,0 +1,14 @@
+{
+    "host": "yourserver.aternos.me", 
+    "port": 25565,
+    "username": "AFK_Pro_Bot",
+    "version": "1.20.1",
+    "reconnect_delay": 5000,
+    "movement_interval": 3000,
+    "anti_kick_interval": 60000,
+    "chat_messages": [
+        "Keeping the server online!",
+        "Server is active! 🚀",
+        "Hello everyone!"
+    ]
+}
